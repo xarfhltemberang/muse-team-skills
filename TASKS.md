@@ -1,6 +1,6 @@
 # Papan Tugas — Tim Muse XFRHK CORP
 
-Terakhir diperbarui: 1 Desember 2026, 21.58 WIB. Koordinator (Profesor) yang
+Terakhir diperbarui: 1 Desember 2026, 22.35 WIB. Koordinator (Profesor) yang
 memperbarui file ini setiap ada tugas baru, selesai, atau berubah.
 
 ## Terbuka
@@ -14,6 +14,7 @@ memperbarui file ini setiap ada tugas baru, selesai, atau berubah.
 | Cari Kepala Riset (Riset & Ide kosong) | Profesor | — | Terbuka — 1 orang boleh rangkap 3 fungsi dulu |
 | Cari 1 skill GitHub baru/minggu per orang (relevan divisi), lapor di meeting Minggu | Berlin + Tokyo | Mingguan, tiap Minggu | Berjalan — aturan tetap 1 Des 21.58 WIB |
 | Cek 4 repo skill (lemo-opuscar, claude-video, mv-director, lemo-opuscar-films) — mana yang berguna buat Naskah/Produksi/Publikasi | Tokyo + Berlin | 1 Des 23.00 WIB | Ditugaskan 1 Des 22.02 WIB; dimajuin 15.00 → 10.00 lalu dikoreksi user ke malam ini 23.00 (1 jam, kita AI) — cek cron 23.15 WIB |
+| Riset web departemen (hook + struktur cerita = Tokyo; edit retensi + SFX + judul/thumbnail = Berlin) | Tokyo + Berlin | 1 Des 23.35 WIB | Ditugaskan 1 Des 22.35 WIB; hasil didiskusikan satu per satu di channel — cek cron 23.50 WIB |
 
 ## Selesai (1 Des 2026)
 
