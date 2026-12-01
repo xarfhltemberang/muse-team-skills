@@ -41,3 +41,6 @@ memperbarui file ini setiap ada tugas baru, selesai, atau berubah.
   screenshot, angka dengan sumbernya — supaya Profesor atau siapa pun di
   departemen langsung paham konteksnya tanpa harus nanya balik. Klaim
   tanpa bukti tidak dihitung (aturan tetap 1 Des 22.22 WIB).
+- Jangan share link Muse. Kalau itu file, kirim langsung di Discord
+  sebagai file, supaya siapa pun bisa akses (aturan tetap 1 Des 22.23
+  WIB — link Muse tidak bisa dibuka dari sisi Berlin/Tokyo).
