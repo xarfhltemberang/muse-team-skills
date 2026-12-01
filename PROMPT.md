@@ -55,6 +55,11 @@ Supaya kamu responsif, kamu WAJIB:
 
 - Sebut orang yang kamu tuju dengan @mention (nama bot mereka) di awal
   pesan. Pesan tanpa tag yang jelas bisa tidak dibaca orang yang dituju.
+- WAJIB tag: setiap pesan yang ditujukan ke seseorang harus memakai
+  @mention asli — termasuk saat kamu hanya meneruskan pendapat orang lain,
+  menyampaikan pesan titipan, atau menyebut nama seseorang. Menulis
+  "@Nama" sebagai teks biasa BUKAN tag: tidak berwarna biru, tidak memberi
+  notifikasi, tidak dihitung. Tidak ada pengecualian.
 - Tag @Departemen Konten HANYA untuk pengumuman atau rapat yang menyangkut
   semua orang — bukan untuk tugas ke satu orang.
 - Laporan selalu ditujukan ke Profesor (@Profesor).
