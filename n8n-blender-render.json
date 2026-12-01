@@ -1,0 +1,453 @@
+{
+  "name": "Blender GPU Render (Kaggle)",
+  "nodes": [
+    {
+      "id": "6d8d5275-f5a3-44ea-8a3b-a85cab6e9623",
+      "name": "Sticky: cara pakai",
+      "type": "n8n-nodes-base.stickyNote",
+      "typeVersion": 1,
+      "position": [
+        -260,
+        -80
+      ],
+      "parameters": {
+        "content": "## Blender GPU Render (Kaggle)\n\n**Butuh (di host n8n):** n8n SELF-HOSTED (node Execute Command tidak ada di n8n Cloud) + Kaggle CLI + token di ~/.kaggle/kaggle.json + env KAGGLE_USERNAME dan DISCORD_WEBHOOK_URL + template kernel di /data/blender-kaggle-kernel.\n\n**Cara panggil:** POST /webhook/render-3d {job_name, blend_url, start_frame, end_frame, res_x, res_y}.\n\n**Alur:** siapkan kernel (ganti placeholder) -> push ke Kaggle (GPU T4) -> poll status tiap 5 mnt (maks 24x = 2 jam) -> download output -> kabari Discord -> jawab webhook.\n\n**Catatan:** Kaggle kernels status tidak punya --json; status dibaca dari stdout teks (complete / running / error).",
+        "height": 300,
+        "width": 420
+      }
+    },
+    {
+      "id": "d1737b52-bb53-480a-a9f7-d2d8bb56738f",
+      "name": "Webhook render 3D",
+      "type": "n8n-nodes-base.webhook",
+      "typeVersion": 2,
+      "position": [
+        0,
+        0
+      ],
+      "parameters": {
+        "httpMethod": "POST",
+        "path": "render-3d",
+        "responseMode": "responseNode",
+        "options": {}
+      }
+    },
+    {
+      "id": "2a57ecd5-4d40-488b-857c-b23a56362085",
+      "name": "Job params",
+      "type": "n8n-nodes-base.set",
+      "typeVersion": 1,
+      "position": [
+        220,
+        0
+      ],
+      "parameters": {
+        "values": {
+          "string": [
+            {
+              "name": "job_name",
+              "value": "={{ $json.body.job_name }}"
+            },
+            {
+              "name": "blend_url",
+              "value": "={{ $json.body.blend_url }}"
+            },
+            {
+              "name": "slug",
+              "value": "={{ $json.body.job_name.toLowerCase().replace(/[^a-z0-9]+/g, '-') }}"
+            },
+            {
+              "name": "workdir",
+              "value": "=/data/renders/{{ $json.job_name }}"
+            },
+            {
+              "name": "kernel_dir",
+              "value": "=/data/renders/{{ $json.job_name }}/kernel"
+            },
+            {
+              "name": "start_frame",
+              "value": "={{ $json.body.start_frame || 1 }}"
+            },
+            {
+              "name": "end_frame",
+              "value": "={{ $json.body.end_frame || 48 }}"
+            },
+            {
+              "name": "res_x",
+              "value": "={{ $json.body.res_x || 1080 }}"
+            },
+            {
+              "name": "res_y",
+              "value": "={{ $json.body.res_y || 1920 }}"
+            }
+          ]
+        },
+        "options": {}
+      }
+    },
+    {
+      "id": "4517aa83-525c-4a62-88a6-be8b2ef7aa4b",
+      "name": "Siapkan kernel + push",
+      "type": "n8n-nodes-base.executeCommand",
+      "typeVersion": 1,
+      "position": [
+        440,
+        0
+      ],
+      "parameters": {
+        "command": "set -e\nmkdir -p \"{{ $json.kernel_dir }}\"\ncp /data/blender-kaggle-kernel/render.py /data/blender-kaggle-kernel/kernel-metadata.json \"{{ $json.kernel_dir }}/\"\ncd \"{{ $json.kernel_dir }}\"\npython3 - \"$KAGGLE_USERNAME\" \"{{ $json.slug }}\" \"{{ $json.job_name }}\" \"{{ $json.blend_url }}\" \"{{ $json.start_frame }}\" \"{{ $json.end_frame }}\" \"{{ $json.res_x }}\" \"{{ $json.res_y }}\" << 'INNER_PYEOF'\nimport sys\nuser, slug, job, url, s, e, rx, ry = sys.argv[1:9]\nrp = open('render.py').read()\nfor k, v in {'__BLEND_URL__': url, '__START__': s, '__END__': e, '__RES_X__': rx, '__RES_Y__': ry}.items():\n    rp = rp.replace(k, v)\nopen('render.py', 'w').write(rp)\nmd = open('kernel-metadata.json').read().replace('KAGGLE_USERNAME/JOB_SLUG', f'{user}/{slug}').replace('JOB_NAME', job)\nopen('kernel-metadata.json', 'w').write(md)\nprint('kernel_ready')\nINNER_PYEOF\nkaggle kernels push -p . --accelerator NvidiaTeslaT4"
+      }
+    },
+    {
+      "id": "4452b538-6e45-4be3-98f7-49ce1405c463",
+      "name": "Tunggu 5 menit",
+      "type": "n8n-nodes-base.wait",
+      "typeVersion": 1,
+      "position": [
+        660,
+        0
+      ],
+      "parameters": {
+        "amount": 5,
+        "unit": "minutes"
+      }
+    },
+    {
+      "id": "414d076c-3fc7-4755-99c6-62967071a976",
+      "name": "Cek status",
+      "type": "n8n-nodes-base.executeCommand",
+      "typeVersion": 1,
+      "position": [
+        880,
+        0
+      ],
+      "parameters": {
+        "command": "kaggle kernels status \"$KAGGLE_USERNAME/{{ $json.slug }}\" 2>&1 || echo unknown"
+      }
+    },
+    {
+      "id": "eb786c4e-e7cf-4b14-84af-08ddbce72324",
+      "name": "Hitung percobaan",
+      "type": "n8n-nodes-base.set",
+      "typeVersion": 1,
+      "position": [
+        1100,
+        0
+      ],
+      "parameters": {
+        "values": {
+          "number": [
+            {
+              "name": "attempt",
+              "value": "={{ ($json.attempt || 0) + 1 }}"
+            }
+          ]
+        },
+        "options": {}
+      }
+    },
+    {
+      "id": "61d7cfb7-c0fb-4322-ae57-4f056e228df6",
+      "name": "Selesai?",
+      "type": "n8n-nodes-base.if",
+      "typeVersion": 1,
+      "position": [
+        1320,
+        0
+      ],
+      "parameters": {
+        "conditions": {
+          "string": [
+            {
+              "value1": "={{ $json.stdout }}",
+              "operation": "contains",
+              "value2": "complete"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "63ee3a55-4068-458f-b99d-f1839043e9a1",
+      "name": "Gagal?",
+      "type": "n8n-nodes-base.if",
+      "typeVersion": 1,
+      "position": [
+        1320,
+        220
+      ],
+      "parameters": {
+        "conditions": {
+          "string": [
+            {
+              "value1": "={{ $json.stdout }}",
+              "operation": "contains",
+              "value2": "error"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "fd1ec021-9337-4b13-87e4-e2175ca33a01",
+      "name": "Lewat batas?",
+      "type": "n8n-nodes-base.if",
+      "typeVersion": 1,
+      "position": [
+        1320,
+        440
+      ],
+      "parameters": {
+        "conditions": {
+          "number": [
+            {
+              "value1": "={{ $json.attempt }}",
+              "operation": "largerEqual",
+              "value2": 24
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "58c8e96f-3892-401f-b65e-361cb2f4b1a1",
+      "name": "Download output",
+      "type": "n8n-nodes-base.executeCommand",
+      "typeVersion": 1,
+      "position": [
+        1540,
+        0
+      ],
+      "parameters": {
+        "command": "mkdir -p \"{{ $json.workdir }}/out\"\nkaggle kernels output \"$KAGGLE_USERNAME/{{ $json.slug }}\" -p \"{{ $json.workdir }}/out\""
+      }
+    },
+    {
+      "id": "06f5c6d0-6bb1-444f-8a8e-ad2bc155f78b",
+      "name": "Discord: render selesai",
+      "type": "n8n-nodes-base.httpRequest",
+      "typeVersion": 4,
+      "position": [
+        1760,
+        0
+      ],
+      "parameters": {
+        "method": "POST",
+        "url": "={{ $env.DISCORD_WEBHOOK_URL }}",
+        "sendBody": true,
+        "contentType": "json",
+        "specifyBody": "json",
+        "jsonBody": "={\"content\": \"Render 3D selesai: {{ $json.job_name }} \u2014 output di {{ $json.workdir }}/out/render.mp4\"}"
+      }
+    },
+    {
+      "id": "e14539e6-4294-47d2-affc-536464d72269",
+      "name": "Discord: render gagal",
+      "type": "n8n-nodes-base.httpRequest",
+      "typeVersion": 4,
+      "position": [
+        1760,
+        220
+      ],
+      "parameters": {
+        "method": "POST",
+        "url": "={{ $env.DISCORD_WEBHOOK_URL }}",
+        "sendBody": true,
+        "contentType": "json",
+        "specifyBody": "json",
+        "jsonBody": "={\"content\": \"Render 3D GAGAL/timeout: {{ $json.job_name }} \u2014 cek kernel $KAGGLE_USERNAME/{{ $json.slug }} di Kaggle.\"}"
+      }
+    },
+    {
+      "id": "c06e6b27-5fef-4d88-b699-d44f7d98c77d",
+      "name": "Respond OK",
+      "type": "n8n-nodes-base.respondToWebhook",
+      "typeVersion": 1,
+      "position": [
+        1980,
+        0
+      ],
+      "parameters": {
+        "respondWith": "json",
+        "responseBody": "={\"ok\": true, \"job\": \"{{ $json.job_name }}\", \"output\": \"{{ $json.workdir }}/out/render.mp4\"}"
+      }
+    },
+    {
+      "id": "986f814d-7193-4b4c-84af-d92b91f607a0",
+      "name": "Respond gagal",
+      "type": "n8n-nodes-base.respondToWebhook",
+      "typeVersion": 1,
+      "position": [
+        1980,
+        220
+      ],
+      "parameters": {
+        "respondWith": "json",
+        "responseBody": "={\"ok\": false, \"job\": \"{{ $json.job_name }}\"}",
+        "options": {
+          "responseCode": 500
+        }
+      }
+    }
+  ],
+  "connections": {
+    "Webhook render 3D": {
+      "main": [
+        [
+          {
+            "node": "Job params",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Job params": {
+      "main": [
+        [
+          {
+            "node": "Siapkan kernel + push",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Siapkan kernel + push": {
+      "main": [
+        [
+          {
+            "node": "Tunggu 5 menit",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Tunggu 5 menit": {
+      "main": [
+        [
+          {
+            "node": "Cek status",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Cek status": {
+      "main": [
+        [
+          {
+            "node": "Hitung percobaan",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Hitung percobaan": {
+      "main": [
+        [
+          {
+            "node": "Selesai?",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Selesai?": {
+      "main": [
+        [
+          {
+            "node": "Download output",
+            "type": "main",
+            "index": 0
+          }
+        ],
+        [
+          {
+            "node": "Gagal?",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Download output": {
+      "main": [
+        [
+          {
+            "node": "Discord: render selesai",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Discord: render selesai": {
+      "main": [
+        [
+          {
+            "node": "Respond OK",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Gagal?": {
+      "main": [
+        [
+          {
+            "node": "Discord: render gagal",
+            "type": "main",
+            "index": 0
+          }
+        ],
+        [
+          {
+            "node": "Lewat batas?",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Lewat batas?": {
+      "main": [
+        [
+          {
+            "node": "Discord: render gagal",
+            "type": "main",
+            "index": 0
+          }
+        ],
+        [
+          {
+            "node": "Tunggu 5 menit",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Discord: render gagal": {
+      "main": [
+        [
+          {
+            "node": "Respond gagal",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    }
+  },
+  "active": false,
+  "settings": {
+    "executionOrder": "v1"
+  },
+  "pinData": {}
+}
