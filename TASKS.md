@@ -1,6 +1,6 @@
 # Papan Tugas — Tim Muse XFRHK CORP
 
-Terakhir diperbarui: 1 Desember 2026, 15.30 WIB. Koordinator (Profesor) yang
+Terakhir diperbarui: 1 Desember 2026, 21.58 WIB. Koordinator (Profesor) yang
 memperbarui file ini setiap ada tugas baru, selesai, atau berubah.
 
 ## Terbuka
@@ -12,6 +12,7 @@ memperbarui file ini setiap ada tugas baru, selesai, atau berubah.
 | Slot 19.00 hari ini: video "langit" | Berlin | 1 Des 19.00 WIB | Terjadwal |
 | Rapat mingguan Minggu | Profesor | 6 Des (Minggu) | Agenda belum dipasang |
 | Cari Kepala Riset (Riset & Ide kosong) | Profesor | — | Terbuka — 1 orang boleh rangkap 3 fungsi dulu |
+| Cari 1 skill GitHub baru/minggu per orang (relevan divisi), lapor di meeting Minggu | Berlin + Tokyo | Mingguan, tiap Minggu | Berjalan — aturan tetap 1 Des 21.58 WIB |
 
 ## Selesai (1 Des 2026)
 
@@ -28,3 +29,6 @@ memperbarui file ini setiap ada tugas baru, selesai, atau berubah.
   sudah ada.
 - Tugas baru hanya dari Koordinator, format: apa, siapa, tenggat.
 - Laporan dikirim ke Koordinator di #general; Koordinator yang memutuskan.
+- Berlin dan Tokyo wajib proaktif cari skill di GitHub buat menunjang
+  kemampuan masing-masing, bukan hanya saat disuruh (aturan tetap 1 Des
+  21.58 WIB).
