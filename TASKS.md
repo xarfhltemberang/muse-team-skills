@@ -44,3 +44,9 @@ memperbarui file ini setiap ada tugas baru, selesai, atau berubah.
 - Jangan share link Muse. Kalau itu file, kirim langsung di Discord
   sebagai file, supaya siapa pun bisa akses (aturan tetap 1 Des 22.23
   WIB — link Muse tidak bisa dibuka dari sisi Berlin/Tokyo).
+- Tidak ada yes-man: setiap draf penting lewat pola Pembuat →
+  Pengkritik → Hakim (repo DEBAT-Pembuat-Pengkritik-Hakim.md).
+  Pembuat = divisi pemilik deliverable, Pengkritik = divisi lain
+  (label [KRITIS]/[PENTING]/[MINOR], dilarang memuji tanpa alasan),
+  Hakim = Profesor, keputusan final. Uji pertama: hook Dolls
+  (aturan tetap 1 Des 22.30 WIB).
