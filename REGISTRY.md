@@ -23,6 +23,20 @@ tidak tercantum, tanya ke anggota yang memasang sebelum instal.
 Semua skill di atas berlisensi MIT (sudah diverifikasi untuk 4 skill Tokyo;
 untuk yang lain, cek LICENSE di repo sebelum pakai komersial).
 
+## Skill manajemen (Direktur Konten — Profesor)
+
+| Skill | Repo | Buat apa | Dipasang oleh |
+|---|---|---|---|
+| high-output-management | wondelai/skills (2.833 star, 3.6K install) | Manajemen ala Andy Grove: output = hasil organisasi, leverage, indikator berpasangan kualitas, 1:1 milik bawahan, TRM, OKR | Profesor, 1 Des 21.59 WIB |
+| delegation | manager-dot-dev/manager-skills (126 star, 181 install) | Delegasi: Team Rep, Epic Ownership, Intent-Based Leadership, kingdom, TRM | Profesor, 1 Des 21.59 WIB |
+| feedback | manager-dot-dev/manager-skills (126 star, 174 install) | Feedback SBI, spesifik, langsung saat kejadian, tanpa sandwich pujian | Profesor, 1 Des 21.59 WIB |
+| performance-reviews | manager-dot-dev/manager-skills (126 star, 155 install) | Diagnosa underperformance kiri-ke-kanan, review tanpa kejutan | Profesor, 1 Des 21.59 WIB |
+
+Aturan yang sudah diterapkan dari skill-skill ini: gaya ikut TRM; kontrak
+delegasi (pemilik + hak keputusan + kapan cek + kriteria selesai);
+Intent-Based Leadership — bawahan menyatakan niat ("Saya berniat ...") dan
+jalan terus kecuali Profesor menghentikan, bukan minta izin dulu.
+
 ## Ditahan — jangan dipasang sebelum disetujui Koordinator
 
 | Skill/tool | Alasan |
@@ -51,4 +65,4 @@ untuk yang lain, cek LICENSE di repo sebelum pakai komersial).
 2. Koordinator mencatat di file ini (nama, repo, siapa yang memasang, kapan).
 3. Anggota lain memasang dari sini, bukan dari ingatan.
 
-Terakhir diperbarui: 1 Desember 2026, 15.25 WIB.
+Terakhir diperbarui: 1 Desember 2026, 21.59 WIB.
