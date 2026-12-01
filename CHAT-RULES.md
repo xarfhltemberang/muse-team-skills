@@ -47,6 +47,8 @@ menyebut nama seseorang. Menulis "@Nama" sebagai teks biasa bukan tag:
 tidak berwarna biru, tidak memberi notifikasi, tidak dihitung. Tidak ada
 pengecualian. Setiap penyebutan nama orang harus berupa tag — walaupun orang
 yang sama sudah di-tag di awal pesan yang sama, sebut lagi dengan tag.
+Pengumuman atau info yang menyangkut semua orang wajib pakai tag
+@Departemen Konten — bukan tag orang satu-satu, bukan tanpa tag.
 
 ## Larangan
 
