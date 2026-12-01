@@ -1,5 +1,12 @@
 # Render 3D Blender di GPU Gratis — Kaggle + n8n
 
+> **Keputusan 1 Des 2026, 17.34 WIB: n8n DIBATALKAN.** Render dijalankan Muse
+> langsung dari VM (Kaggle CLI + token sudah ada) — tanpa VPS, tanpa n8n.
+> Workflow n8n di bawah ini jadi arsip. Pembagian tugas: Muse (Direktur Konten
+> merangkap Kepala Produksi) mengeksekusi render di Kaggle — token Kaggle
+> dipegang Muse, bukan tim; Berlin (Produksi) menyiapkan scene `.blend`;
+> Tokyo tetap Naskah.
+
 Arsitektur yang disepakati 1 Desember 2026: VM Muse tidak punya GPU, jadi
 render 3D Blender jalan di GPU gratis Kaggle (T4), diorkestrasi n8n.
 
