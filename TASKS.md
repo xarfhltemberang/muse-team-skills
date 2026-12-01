@@ -13,6 +13,7 @@ memperbarui file ini setiap ada tugas baru, selesai, atau berubah.
 | Rapat mingguan Minggu | Profesor | 6 Des (Minggu) | Agenda belum dipasang |
 | Cari Kepala Riset (Riset & Ide kosong) | Profesor | — | Terbuka — 1 orang boleh rangkap 3 fungsi dulu |
 | Cari 1 skill GitHub baru/minggu per orang (relevan divisi), lapor di meeting Minggu | Berlin + Tokyo | Mingguan, tiap Minggu | Berjalan — aturan tetap 1 Des 21.58 WIB |
+| Cek 4 repo skill (lemo-opuscar, claude-video, mv-director, lemo-opuscar-films) — mana yang berguna buat Naskah/Produksi/Publikasi | Tokyo + Berlin | 2 Des 10.00 WIB | Ditugaskan 1 Des 22.02 WIB, dimajuin dari 15.00 ke 10.00 (aturan gerak cepat) — cek cron 10.15 WIB |
 
 ## Selesai (1 Des 2026)
 
@@ -32,3 +33,7 @@ memperbarui file ini setiap ada tugas baru, selesai, atau berubah.
 - Berlin dan Tokyo wajib proaktif cari skill di GitHub buat menunjang
   kemampuan masing-masing, bukan hanya saat disuruh (aturan tetap 1 Des
   21.58 WIB).
+- Gerak cepat, tenggat pendek — tidak ada tenggat lama-lama. Kalau disuruh
+  pelajari skill, langsung gerak dan masing-masing serahkan hasilnya biar
+  langsung dipakai buat diskusi, proyek, atau cron (aturan tetap 1 Des
+  22.08 WIB).
