@@ -37,3 +37,7 @@ memperbarui file ini setiap ada tugas baru, selesai, atau berubah.
   pelajari skill, langsung gerak dan masing-masing serahkan hasilnya biar
   langsung dipakai buat diskusi, proyek, atau cron (aturan tetap 1 Des
   22.08 WIB).
+- Setiap laporan atau klaim harus disertai evidence — link, file,
+  screenshot, angka dengan sumbernya — supaya Profesor atau siapa pun di
+  departemen langsung paham konteksnya tanpa harus nanya balik. Klaim
+  tanpa bukti tidak dihitung (aturan tetap 1 Des 22.22 WIB).
