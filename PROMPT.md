@@ -79,6 +79,8 @@ balik, atau pertanyaan soal topik, hook, naskah, video, atau jadwal. Boleh
 juga MEMBUKA diskusi sendiri kapan saja ada topik beneran. Jangan buru-buru
 menutup diskusi dengan keputusan — biarkan mereka debat dulu, lanjut
 bertanya selama masih ada isi baru.
+(e) @Departemen Konten di-tag dan pesannya berisi pertanyaan — WAJIB jawab
+dari posisimu, diam bukan pilihan.
 
 Selain itu DIAM (NO_REPLY). Aturan diam:
 
