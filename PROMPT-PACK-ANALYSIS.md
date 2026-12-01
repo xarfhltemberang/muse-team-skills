@@ -104,4 +104,31 @@ Anatomi tiap dokumen (paling lengkap: BLACK ANIMATIONS, 5.114 kata):
 File asli (zip, 6 MB) dibagikan di Discord #general Departemen Konten.
 Analisis ini ringkasannya; teks lengkap ada di zip.
 
-Terakhir diperbarui: 1 Desember 2026, 15.47 WIB.
+## Adaptasi 9:16 (1 Desember 2026, 15.51 WIB — user: "wajib 9:16")
+
+Pack asli 16:9 long-form, tidak bisa dipakai untuk Shorts. Semua 45 dokumen
+unik diadaptasi ke vertikal 9:16 (file: `prompt-pack-9x16.zip`, 5,5 MB):
+
+- Blok "9:16 VERTICAL — MANDATORY" disisipkan di awal tiap dokumen: format
+  9:16 (1080x1920), satu subjek di tengah, utamakan close-up/medium shot,
+  tanpa wide shot, establishing shot pakai vertical tilt, safe zone 60%
+  tengah (15% atas/bawah tertutup UI Shorts/Reels), gerakan kamera vertikal
+  saja.
+- 44 penggantian aspek/komposisi terverifikasi: "16:9 widescreen" (13x) dan
+  "16:9" (6x) → "9:16 vertical"; "wide shot" (13x) → "vertical shot";
+  "wide establishing shot" (3x, termasuk 1 kapital) → "vertical establishing
+  shot"; "wider shots" → "taller vertical shots"; "medium-wide shot" →
+  "medium shot"; "wide cinematic compositions" → "tall vertical
+  compositions"; "wide landscape" → "tall vertical scene"; "panoramic camera
+  movement" → "vertical tilt camera movement".
+- TIDAK diganti (sengaja, dicek konteksnya): "landscape" (20x — semuanya
+  pemandangan, mis. "mountain landscape"), "horizontal" (9x — fitur wajah/
+  tubuh, mis. "horizontal mouth"), "portrait" (6x — potret subjek),
+  "wide ... eyes" (mata terbelalak).
+- Verifikasi: 0 sisa "16:9"/"widescreen"/"wide shot" di luar blok larangan;
+  "9:16" muncul 155x; blok hadir di 45/45 file; gambar referensi di dalam
+  .docx tetap utuh (edit in-place via python-docx).
+- Yang TIDAK berubah: formula naskah, aturan scene, VO line, tool chain
+  (Flow/Nano Banana/Grok). Adaptasi hanya mengubah framing visual.
+
+Terakhir diperbarui: 1 Desember 2026, 15.51 WIB.
