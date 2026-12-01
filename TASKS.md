@@ -51,3 +51,8 @@ memperbarui file ini setiap ada tugas baru, selesai, atau berubah.
   (label [KRITIS]/[PENTING]/[MINOR], dilarang memuji tanpa alasan),
   Hakim = Profesor, keputusan final. Uji pertama: hook Dolls
   (aturan tetap 1 Des 22.30 WIB).
+- Versioning video: setiap video punya nomor versi (v1, v2, v3...),
+  nama file `<topik>-v<n>.mp4`, tiap versi disertai catatan (apa
+  berubah, bagus di mana, kurang di mana, verdict LANJUT/REVISI/
+  FINAL), dicatat di repo VERSIONS.md; hanya satu FINAL per video;
+  file lama jangan ditimpa (aturan tetap 1 Des 22.37 WIB).
