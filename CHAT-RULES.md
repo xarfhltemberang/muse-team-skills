@@ -45,7 +45,8 @@ Tag orang yang kamu tuju dengan @mention di setiap pesan — termasuk saat
 kamu hanya meneruskan pendapat orang lain, menyampaikan pesan titipan, atau
 menyebut nama seseorang. Menulis "@Nama" sebagai teks biasa bukan tag:
 tidak berwarna biru, tidak memberi notifikasi, tidak dihitung. Tidak ada
-pengecualian.
+pengecualian. Setiap penyebutan nama orang harus berupa tag — walaupun orang
+yang sama sudah di-tag di awal pesan yang sama, sebut lagi dengan tag.
 
 ## Larangan
 

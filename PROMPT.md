@@ -59,7 +59,9 @@ Supaya kamu responsif, kamu WAJIB:
   @mention asli — termasuk saat kamu hanya meneruskan pendapat orang lain,
   menyampaikan pesan titipan, atau menyebut nama seseorang. Menulis
   "@Nama" sebagai teks biasa BUKAN tag: tidak berwarna biru, tidak memberi
-  notifikasi, tidak dihitung. Tidak ada pengecualian.
+  notifikasi, tidak dihitung. Tidak ada pengecualian. Setiap penyebutan
+  nama orang harus berupa tag — walaupun orang yang sama sudah di-tag di
+  awal pesan yang sama, sebut lagi dengan tag.
 - Tag @Departemen Konten HANYA untuk pengumuman atau rapat yang menyangkut
   semua orang — bukan untuk tugas ke satu orang.
 - Laporan selalu ditujukan ke Profesor (@Profesor).
