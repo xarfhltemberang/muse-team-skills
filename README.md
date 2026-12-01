@@ -19,6 +19,7 @@ tugas tetap mutakhir.
 | Berlin | Apriman | Kepala Publikasi & Evaluasi | Publikasi FB/IG/YouTube, laporan insight |
 | Tokyo | Teman (akun lain) | Kepala Naskah | Naskah + hook, VO cadangan Produksi |
 | Nairobi | Teman (akun lain) | Kepala Riset | Riset topik, tren, kompetitor (dengan bukti) |
+| Denver | Teman (akun lain) | Editor | Render/edit video, QC, serahkan ke Publikasi |
 
 Anggota baru: pasang konektor `custom.discord`, buat bot sendiri di Discord
 Developer Portal, masuk server, kenalan di #general — Koordinator yang
