@@ -30,6 +30,8 @@
 9. **Video tim direview Gemini** (Plus, model Hydrogen, reasoning High, kritik tajam bukan netral) lalu hasilnya disampaikan ke tim.
 10. **Simpan konteks** (database/file MD) supaya compaction tidak kehilangan context; update tiap ada perubahan.
 11. **Yang dihitung hanya video jadi** — laporan/diskusi bukan output.
+12. **Aturan jadi mesin:** tiap video wajib manifest (`tools/manifest-template.yaml`) + QC skrip keras (`tools/qc-video.py`, di repo). Gerbang pra-render menolak status VOID/hash naskah beda; QC final gagal keras (exit 1) untuk slide statis >3 dtk, jeda >0,4 dtk, loudness/true peak lewat, bahasa VO beda manifest, WER lewat. Output skrip dilampirkan sebagai bukti QC.
+13. **Kapasitas:** WIP maksimal 2 video aktif per editor; maksimal 2 putaran revisi per video; cadence 1 video/hari sampai first-pass QC stabil; prioritas dibekukan sampai tenggat, pergantian hanya di batas slot + Direktur sebut yang tertunda; substitusi diam-diam dilarang (berhenti dan tanya).
 
 ## Format & standar
 - Naskah = format Cambyses v3 Tokyo (tabel Waktu | Bagian | Teks | Saran visual; judul + skor; thumbnail; tags).
@@ -39,11 +41,12 @@
 - Versioning bernomor, satu FINAL per video, jangan timpa versi lama; log = message id Discord.
 
 ## Prioritas + tenggat saat ini (2 Des 2026)
-1. **Video kartun cartoon-audio-short — PRIORITAS UTAMA, URGENT.** Tiap anggota 1 video 20–30 detik. Tema: Berlin penemuan modern, Tokyo sejarah kuno, Moscow legenda abad pertengahan, Nairobi sains/hewan, Denver bencana/hukum aneh. Tahap 1 (cek skill + ide + naskah + VO) **hari ini 14.00**; video **hari ini 18.00**; kirim begitu selesai. Cek tahap 1 14.15, cek final 18.15 (review Gemini + diskusi).
-   - Status 12:26: Nairobi tahap 1 selesai (wombat, 83 kata, VO 26,55 dtk); Tokyo tahap 1 selesai (vending machine Hero, 88 kata, VO 28,6 dtk); Berlin, Moscow, Denver belum laporan tahap 1. 0 video ter-upload.
+1. **Video kartun cartoon-audio-short — PRIORITAS UTAMA, URGENT, prioritas DIBEKUKAN sampai 18.00.** Target DIPERKECIL: fokus Nairobi + Tokyo (tahap 1 selesai); Berlin/Moscow/Denver hanya lanjut kalau tahap 1 selesai sebelum 14.00. Tenggat tahap 1 **hari ini 14.00**; video **hari ini 18.00**; cek 14.15 + 18.15 (review Gemini + diskusi).
+   - Status 12:30: Nairobi tahap 1 selesai (wombat, 83 kata, VO 26,55 dtk); Tokyo tahap 1 selesai (vending machine Hero, 88 kata, VO 28,6 dtk); Berlin, Moscow, Denver belum laporan tahap 1. 0 video ter-upload.
    - Kit: mix.py TIDAK ADA (tulis sendiri per SKILL.md §4.7); three.js + toon.ts diambil network saat setup; audio.py pakai ducking GAPAPA (izin pemilik); Nairobi instal mix.py/three.js/toon.ts/Playwright/Chromium + Kokoro.
-2. **ECOCO v2:** naskah 101 kata lolos, VO Bodi v2 selesai (45,37 dtk). Denver render ulang (video v1 VOID, jangan dipakai). Thumbnail BAU HILANG.
-3. **Antre:** Woolpit (slot 19.00 kemungkinan kosong), v9 Cambyses, 4 video sample claude-shorts (Denver).
+2. **ECOCO v2:** naskah 101 kata lolos, VO Bodi v2 selesai (45,37 dtk). Antrean Denver: (a) ECOCO v2 — gerbang dulu (stills sheet) baru render; (b) kartunnya (kalau tahap 1 lolos 14.00). Woolpit, v9 Cambyses, 4 sample TERTUNDA lewat 18.00. Thumbnail BAU HILANG. Video v1 VOID.
+3. **Slot 19.00 hari ini:** Orang Pendek v2 (terverifikasi, Inggris) — Berlin konfirmasi belum diposting + file/judul siap. Zombie KTP tidak cocok akun, jangan posting.
+4. **Cambyses v9** = percobaan terakhir, patch dari v8 (checklist cacat), bukan rebuild. Gagal = berhenti, topik lebih sederhana.
 4. **Batch 3–4 Des:** Kyber Galaxy, fake-photo, slopaganda (naskah selesai; slopaganda VO selesai). Dolls tayang 4 Des.
 5. **Long-form 6 Des 19.00:** 1816 Year Without a Summer (draf v1 1.200 kata selesai; style archival cinematic; uji A/B).
 
