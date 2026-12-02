@@ -113,3 +113,10 @@ pemilik jelek, ganti skill-nya — jangan pakai skill itu lagi.
 - Kategori wajib: Ditambah, Diubah, Dihapus, Ditingkatkan.
 - Tiap item wajib menulis sebelum vs sesudah, alasan/sumber reviewnya, dan status direncanakan atau sudah dikerjakan.
 - Aturan ini berlaku untuk semua anggota. Tokyo dan Nairobi sudah menjalankannya untuk Hero dan Wombat; anggota lain mengikuti format yang sama.
+
+## Jangan bebankan review ke pemilik
+
+- Pemilik tidak wajib mereview video satu per satu. Tim ada untuk mempermudah pemilik, bukan mempersulit.
+- Sebelum video diajukan ke pemilik, wajib lolos review internal: maker cek sendiri, anggota lain kritik, Profesor putuskan, QC skrip lolos, dan review Gemini tajam sudah dijalankan serta perbaikannya dikerjakan.
+- Yang dikirim ke pemilik hanya kandidat final siap tayang, lengkap file final, changelog, bukti QC, dan ringkasan keputusan. Draft mentah, stills bermasalah, dan video yang belum lolos gerbang tidak dilempar ke pemilik untuk direview.
+- Gunakan penalaran sendiri untuk menemukan cacat yang jelas: hook kosong, caption hilang/terpotong, label salah, emosi datar, fakta meleset, VO kecil, tempo/sinkron salah. Jangan menunggu pemilik menunjukkannya.
