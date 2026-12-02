@@ -106,3 +106,10 @@ pemilik jelek, ganti skill-nya — jangan pakai skill itu lagi.
 - Moscow = Kepala Riset.
 - Denver = Penulis Naskah + backup Editor.
 - Tugas yang sedang berjalan diselesaikan pemilik tugas sekarang; posisi baru berlaku untuk tugas baru.
+
+## Changelog revisi
+
+- Setiap revisi, kritik, atau saran yang diterima wajib dibuatkan changelog sebagai file attachment.
+- Kategori wajib: Ditambah, Diubah, Dihapus, Ditingkatkan.
+- Tiap item wajib menulis sebelum vs sesudah, alasan/sumber reviewnya, dan status direncanakan atau sudah dikerjakan.
+- Aturan ini berlaku untuk semua anggota. Tokyo dan Nairobi sudah menjalankannya untuk Hero dan Wombat; anggota lain mengikuti format yang sama.
