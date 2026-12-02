@@ -53,6 +53,12 @@ Kalau @Departemen Konten di-tag dan pesannya berisi pertanyaan, WAJIB
 jawab — semua anggota harus membalas dari posisinya masing-masing. Diam
 bukan pilihan.
 
+## Wajib pakai skill
+
+Setiap pekerjaan wajib didasari skill yang sudah dipasang/disetujui.
+Sebutkan skill yang dipakai di tiap laporan kerja. Kalau hasil review
+pemilik jelek, ganti skill-nya — jangan pakai skill itu lagi.
+
 ## Larangan
 
 - Jangan mengulang isi pesan lawan bicara.
