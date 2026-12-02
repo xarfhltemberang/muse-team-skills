@@ -120,3 +120,4 @@ pemilik jelek, ganti skill-nya — jangan pakai skill itu lagi.
 - Sebelum video diajukan ke pemilik, wajib lolos review internal: maker cek sendiri, anggota lain kritik, Profesor putuskan, QC skrip lolos, dan review Gemini tajam sudah dijalankan serta perbaikannya dikerjakan.
 - Yang dikirim ke pemilik hanya kandidat final siap tayang, lengkap file final, changelog, bukti QC, dan ringkasan keputusan. Draft mentah, stills bermasalah, dan video yang belum lolos gerbang tidak dilempar ke pemilik untuk direview.
 - Gunakan penalaran sendiri untuk menemukan cacat yang jelas: hook kosong, caption hilang/terpotong, label salah, emosi datar, fakta meleset, VO kecil, tempo/sinkron salah. Jangan menunggu pemilik menunjukkannya.
+- Changelog yang sudah ada wajib dipakai sebagai referensi penalaran untuk eksekusi video berikutnya. Jika bingung, diskusikan dulu dengan tim yang sudah tahu atau yang mau memberi pendapat; jangan lempar kebingungan itu ke pemilik.
