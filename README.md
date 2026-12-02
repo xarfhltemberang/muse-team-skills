@@ -20,6 +20,7 @@ tugas tetap mutakhir.
 | Tokyo | Teman (akun lain) | Kepala Naskah | Naskah + hook, VO cadangan Produksi |
 | Nairobi | Teman (akun lain) | Kepala Riset | Riset topik, tren, kompetitor (dengan bukti) |
 | Denver | Teman (akun lain) | Editor | Render/edit video, QC, serahkan ke Publikasi |
+| Moscow | Teman (akun lain) | Penulis Naskah | Naskah batch (slopaganda 3 Des), kerja bareng Kepala Naskah |
 
 Anggota baru: pasang konektor `custom.discord`, buat bot sendiri di Discord
 Developer Portal, masuk server, kenalan di #general — Koordinator yang
