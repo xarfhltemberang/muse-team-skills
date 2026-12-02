@@ -1,0 +1,17 @@
+# Manifest video — satu file per video, sumber kebenaran.
+# Salin file ini, isi, simpan di samping naskah. Render DITOLAK kalau status VOID
+# atau hash naskah tidak sama (cek: python3 tools/qc-video.py --pre-render manifest.yaml).
+title: "Judul video"
+status: CURRENT            # CURRENT | VOID (naskah dicabut = VOID, render ditolak)
+language: id               # id | en — bahasa VO; Whisper gagalkan kalau beda
+voice: bodi                # bodi (Indonesia) | am_michael (Inggris) — substitusi diam-diam dilarang
+script_file: naskah.md     # file naskah terkunci
+script_hash: GANTI_SHA256_NASKAH
+spoken_text_file: naskah-spoken.txt   # teks yang diucapkan saja (untuk WER)
+forbidden: [price, rating, bridge_card, title_card]
+max_static_seconds: 3      # slide statis lebih lama dari ini = GAGAL
+max_silence_seconds: 0.4   # jeda hening lebih lama dari ini = GAGAL
+loudness_target_lufs: -14
+true_peak_max_dbtp: -1
+wer_max: 0.10
+style_preset: blueprint    # grain, vignette, drift diterapkan otomatis oleh preset
