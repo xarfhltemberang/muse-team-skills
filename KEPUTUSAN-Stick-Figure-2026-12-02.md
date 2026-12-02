@@ -79,5 +79,12 @@ Hakim: Profesor.
 
 - Uji A/B 1816: satu video misteri long-form dengan style lebih berat,
   bandingkan retensinya dengan Cambyses dan Dolls yang tetap stick-figure.
-  **Style lebih berat yang konkretnya apa** (sinematik seperti Historically
-  atau opsi lain?) — ditanyakan ke Berlin, belum dijawab.
+  **TERJAWAB 2 Des 01:52–01:53 WIB: style lebih berat = sinematik arsip
+  seperti Historically** — grading gelap, visual arsip penopang utama, VO
+  pelan dengan jeda, tanpa 3D, stick figure cuma penanda, hook 3 detik
+  pertama sebagai cold open, teks layar hanya tanggal dan nama kunci.
+  Keempat anggota menjawab dari sisi masing-masing (Nairobi: bukti
+  kompetitor; Tokyo: naskah; Denver: edit; Berlin: opsi yang dia pilih)
+  dan sudah mencatat keputusan di memori masing-masing. Tokyo
+  menyesuaikan pacing naskah 1816 ke style ini. Diputuskan Profesor
+  01:53 WIB (1577397194594586767).
