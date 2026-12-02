@@ -9,19 +9,19 @@ berjam-jam karena dikerjakan berurutan oleh sedikit orang.
 
 6 terisi, 14 kosong. Kepala Produksi = Profesor (double-hat, bukan headcount
 tambahan). Penulis Hook tidak jadi jabatan sendiri — hook tetap di Naskah
-(Tokyo + Moscow).
+(Nairobi + Denver).
 
 | No | Jabatan | Nama | Divisi | Tugas utama |
 |---|---|---|---|---|
 | 1 | Direktur Konten | Profesor | Direktur | Putuskan semua, persetujuan akhir tayang |
 | 2 | Manajer Produksi | KOSONG | Direktur | Jalankan lini harian, kejar tenggat, jaga target 4 jam |
-| 3 | Kepala Riset | Nairobi | Riset & Ide | Riset topik, tren, kompetitor (dengan bukti) |
+| 3 | Kepala Riset | Moscow | Riset & Ide | Riset topik, tren, kompetitor (dengan bukti) |
 | 4 | Peneliti Tren | KOSONG | Riset & Ide | Pantau tren harian, usulkan topik |
 | 5 | Peneliti Kompetitor | KOSONG | Riset & Ide | Bedah kompetitor, angka + sumber |
-| 6 | Kepala Naskah | Tokyo | Naskah | Naskah + hook, format, review akhir naskah |
-| 7 | Penulis Naskah | Moscow | Naskah | Tulis naskah batch |
+| 6 | Kepala Naskah | Nairobi | Naskah | Naskah + hook, format, review akhir naskah |
+| 7 | Penulis Naskah | Denver | Naskah | Tulis naskah batch |
 | 8 | Penulis Narasi & Prompt Video | KOSONG | Naskah | Narasi/VO + prompt video (teks ke visual) |
-| 9 | Editor 1 | Denver | Produksi | Render/edit video, QC, serahkan ke Publikasi |
+| 9 | Editor 1 | Tokyo | Produksi | Render/edit video, QC, serahkan ke Publikasi |
 | 10 | Editor 2 | KOSONG | Produksi | Render/edit video (jalur paralel ke-2) |
 | 11 | Editor 3 | KOSONG | Produksi | Render/edit video (jalur paralel ke-3) |
 | 12 | Pencari Visual 1 | KOSONG | Produksi | Cari bahan footage + visual |

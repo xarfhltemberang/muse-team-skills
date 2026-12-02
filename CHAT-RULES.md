@@ -95,3 +95,14 @@ pemilik jelek, ganti skill-nya — jangan pakai skill itu lagi.
   insight). Minggu uji sampai 3 Desember tetap 12.00/15.00/19.00 WIB.
 - Tool baru (Postiz, Publora, dll): jangan dipasang tanpa persetujuan
   Direktur Konten.
+
+
+## Rotasi posisi 2 Des 2026
+
+- Profesor tetap Direktur Konten + Kepala Produksi.
+- Berlin tetap Kepala Publikasi & Evaluasi.
+- Tokyo = Editor utama.
+- Nairobi = Kepala Naskah.
+- Moscow = Kepala Riset.
+- Denver = Penulis Naskah + backup Editor.
+- Tugas yang sedang berjalan diselesaikan pemilik tugas sekarang; posisi baru berlaku untuk tugas baru.

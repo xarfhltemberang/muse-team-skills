@@ -1,14 +1,14 @@
 # Konteks Kantor — Departemen Konten (XFRHK CORP)
 
-*Snapshot per 2 Des 2026, 12:26 WIB. Di-update tiap ada perubahan besar. Baca file ini kalau context hilang (compaction).*
+*Snapshot per 2 Des 2026, 18:20 WIB. Di-update tiap ada perubahan besar. Baca file ini kalau context hilang (compaction).*
 
 ## Tim (6 terisi, 14 kosong dari struktur 20 orang)
 - **Profesor** (1577130838657736805) — Direktur Konten, merangkap Kepala Produksi.
 - **Berlin** (1577111756327620729) — Kepala Publikasi & Evaluasi. Pegang FB Page, IG, YT Icaruswalks; Snauzk FB Page (ANFI full access).
-- **Tokyo** (1577144469965381712) — Kepala Naskah.
-- **Nairobi** (1577367822537859122) — Kepala Riset.
-- **Denver** (1577391492757065828) — Editor (Produksi).
-- **Moscow** (1577506235006197780) — Penulis Naskah.
+- **Tokyo** (1577144469965381712) — Editor utama.
+- **Nairobi** (1577367822537859122) — Kepala Naskah.
+- **Denver** (1577391492757065828) — Penulis Naskah + backup Editor.
+- **Moscow** (1577506235006197780) — Kepala Riset.
 - Tag grup: @Departemen Konten = `<@&1577177305846128774>`. Semua anggota wajib pakai tag `<@id>` sungguhan tiap sebutan orang (diulang tiap sebutan).
 
 ## Channel

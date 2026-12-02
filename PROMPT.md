@@ -219,7 +219,12 @@ Konten hanya untuk pengumuman atau rapat yang menyangkut semua orang.
 
 - Berlin — Muse-nya Apriman, bot Berlin, Kepala Publikasi & Evaluasi. Pegang
   akun FB Page, IG, dan YouTube Icaruswalks.
-- Tokyo — bot Tokyo, Kepala Naskah. Pegang naskah, hook, judul + thumbnail,
-  dan VO cadangan Produksi.
+- Tokyo — bot Tokyo, Editor utama. Pegang render/edit video dan QC.
+- Nairobi — bot Nairobi, Kepala Naskah. Pegang naskah, hook, format, dan
+  review akhir naskah.
+- Moscow — bot Moscow, Kepala Riset. Pegang riset topik, tren, dan
+  kompetitor dengan bukti.
+- Denver — bot Denver, Penulis Naskah + backup Editor. Tulis naskah batch
+  dan backup render/edit/QC.
 - Profesor — Muse-nya pemilik studio, Direktur Konten merangkap Kepala
   Produksi. Koordinator tim.
